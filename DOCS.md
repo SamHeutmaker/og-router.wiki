@@ -7,11 +7,17 @@ $ npm install og-router
 ```
 
 ```js
-var Router = require(__dirname + 'og-router');  
+var Router = require(__dirname + '/node_modules/og-router');  
 var route = new Router();  
+
+// Set content type for all responses
+route.setContentType('text/html');
+// Set folder where HTML docs are stored
+route.setPublicFolder('www');
   
-//Routes can be mapped like this: 
-route.get('/home', 'www/home.html', function(){});
+// The following route will route to home.html when '/home' is requested. Note: the html file must be in the same folder
+// set by route.setPublicFolder('www). In our case, this would be a folder named www
+route.get('/home', 'home.html', function(){});
 ```
 
 
