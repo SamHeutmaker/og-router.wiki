@@ -1,1 +1,1 @@
-Welcome to the og-router wiki!
+CHECK THE DOCS PAGE OF THIS WIKI FOR og-router DOCS
