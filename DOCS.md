@@ -2,13 +2,17 @@
 
 **To use**
 
-$ npm install og-router<br/>
+```bash
+$ npm install og-router
+```
 
-var Router = require(__dirname + 'og-router');  <br>
-var route = new Router();   <br>
-//Routes can be mapped like this:  <br>
-route.get('/home', 'www/home.html', function(){});<br>
-
+```js
+var Router = require(__dirname + 'og-router');  
+var route = new Router();  
+  
+//Routes can be mapped like this: 
+route.get('/home', 'www/home.html', function(){});
+```
 
 
 
@@ -16,29 +20,49 @@ route.get('/home', 'www/home.html', function(){});<br>
 
 **METHODS**
 ***
-> .setContentType(contentType); // Set the content type of all response headers <br/>
-contentType: the content type you would like to set in string format <br/>
+```js
+.setContentType(contentType); // Set the content type of all response headers   
+```
+`**contentType: **the content type you would like to set in string format`
 
-> .setPublicFolder(pathToFolder); // Set the base folder of where html files are stored  
-pathToFolder: The path to the folder that holds your HTML documents
+***
+```js
 
-> .get(path, fileToRender, callback);<br/>
-path: the path of the request being made<br/>
-file: a string containing the path of the HTML file to send as a response<br/>
-callback: a callback to execute before the HTML file it rendered<br/><br/>
-> .post(path, fileToRender, callback);<br/>
-path: the path of the request being made<br/>
-file: a string containing the path of the HTML file to send as a response<br/>
-callback: a callback to execute before the HTML file it rendered<br/><br/>
-> .patch(path, fileToRender, callback);<br/>
-path: the path of the request being made<br/>
-file: a string containing the path of the HTML file to send as a response<br/>
-callback: a callback to execute before the HTML file it rendered<br/><br/>
-> .put(path, fileToRender, callback);<br/>
-path: the path of the request being made<br/>
-file: a string containing the path of the HTML file to send as a response<br/>
-callback: a callback to execute before the HTML file it rendered<br/><br/>
-> .delete(path, fileToRender, callback);<br/>
-path: the path of the request being made<br/>
-file: a string containing the path of the HTML file to send as a response<br/>
-callback: a callback to execute before the HTML file it rendered<br/>
+.setPublicFolder(pathToFolder); // Set the base folder of where html files are stored  
+```
+pathToFolder: The path to the folder that holds your HTML documents`
+
+***
+```.js
+.get(path, fileToRender, callback);
+```
+path: the path of the request being made   
+fil: a string containing the path of the HTML file to send as a response   
+callback:a callback to execute before the HTML file it rendered   
+***
+```.js    
+.post(path, fileToRender, callback);   
+```
+path: the path of the request being made   
+fileToRender: a string containing the path of the HTML file to send as a response   
+callback: a callback to execute before the HTML file it rendered   
+***
+```.js
+.patch(path, fileToRender, callback);
+```
+path: the path of the request being made
+fileToRender: a string containing the path of the HTML file to send as a response     
+callback: a callback to execute before the HTML file it rendered    
+***
+```.js
+.put(path, fileToRender, callback);   
+path: the path of the request being made   
+fileToRender: a string containing the path of the HTML file to send as a response   
+callback: a callback to execute before the HTML file it rendered   
+***
+```.js
+.delete(path, fileToRender, callback);   
+```
+path: the path of the request being made   
+fileToRender: a string containing the path of the HTML file to send as a response   
+callback: a callback to execute before the HTML file it rendered   
