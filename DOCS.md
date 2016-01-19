@@ -65,6 +65,7 @@ callback: a callback to execute before the HTML file it rendered
 path: the path of the request being made   
 fileToRender: a string containing the path of the HTML file to send as a response   
 callback: a callback to execute before the HTML file it rendered   
+```
 ***
 ```.js
 .delete(path, fileToRender, callback);   
