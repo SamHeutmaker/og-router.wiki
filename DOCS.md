@@ -23,7 +23,7 @@ route.get('/home', 'www/home.html', function(){});
 ```js
 .setContentType(contentType); // Set the content type of all response headers   
 ```
-`**contentType: **the content type you would like to set in string format`
+contentType: **the content type you would like to set in string format   
 
 ***
 ```js
